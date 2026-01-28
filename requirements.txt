@@ -1,0 +1,7 @@
+pandas
+numpy
+xgboost
+matplotlib
+scikit-learn>=1.6
+imbalanced-learn
+sklearn-compat>=0.1.5
